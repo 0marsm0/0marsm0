@@ -2,7 +2,7 @@
 
 ### Data Engineering Student @ Stockholm Institute of Technology (STI)
 
-I am a Data Engineer transitioning from a background in **safety-critical operations and traffic management**. With over 10 years of experience managing complex flows in high-pressure environments (Stockholm Metro), I now apply that same precision, reliability, and structural thinking to building scalable data pipelines.
+I am a Data Engineer transitioning from a background in **safety-critical operations and traffic management**. With over 10 years of experience managing complex flows in high-pressure environments, I now apply that same precision, reliability, and structural thinking to building scalable data pipelines.
 
 Currently focused on the **Modern Data Stack**, Cloud Infrastructure, and Real-time processing.
 
@@ -13,7 +13,6 @@ Currently focused on the **Modern Data Stack**, Cloud Infrastructure, and Real-t
 **Languages & Core:**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Shell](https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
 
 **Data Engineering & Storage:**
 ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
@@ -37,17 +36,17 @@ Currently focused on the **Modern Data Stack**, Cloud Infrastructure, and Real-t
 
 ### 🚀 Featured Projects
 
-#### 📊 [HR Analytics Data Warehouse](ССЫЛКА_НА_ТВОЙ_РЕПОЗИТОРИЙ)
+#### 📊 [HR Analytics Data Warehouse](https://github.com/0marsm0/hr-analytics-proof-of-concept)
 *An end-to-end ELT solution replacing manual reporting with a cloud-native warehouse.*
 * **Tech:** Snowflake, dbt, dlt, Dagster.
 * **Key Achievement:** Automated data ingestion and implemented Star Schema modeling for high-performance analytics.
 
-#### 🤖 [RAG Document Assistant](ССЫЛКА_НА_ТВОЙ_РЕПОЗИТОРИЙ)
+#### 🤖 [RAG Document Assistant](https://github.com/0marsm0/rag-doc-bot-examensarbete)
 *AI-powered assistant for semantic search within PDF documents.*
 * **Tech:** Python, LanceDB (Vector DB), Google Gemini API, Streamlit.
 * **Key Achievement:** Built a retrieval-augmented generation pipeline to process unstructured data.
 
-#### 📈 [Real-time Crypto Pipeline](ССЫЛКА_НА_ТВОЙ_РЕПОЗИТОРИЙ)
+#### 📈 [Real-time Crypto Pipeline](https://github.com/0marsm0/dataplattform-projekt-grupp8)
 *Streaming data pipeline processing live cryptocurrency market data.*
 * **Tech:** Apache Kafka, Docker, PostgreSQL, Python.
 * **Key Achievement:** Managed real-time data ingestion and containerized deployment.
@@ -55,7 +54,7 @@ Currently focused on the **Modern Data Stack**, Cloud Infrastructure, and Real-t
 ---
 
 ### 📫 Connect with me
-<a href="https://www.linkedin.com/in/ТВОЙ_ПРОФИЛЬ/">
+<a href="https://www.linkedin.com/in/alisher-yuldashev-035676232/">
   <img align="left" alt="Alisher's LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />
 </a>
 <a href="mailto:alish.yuldashev88@gmail.com">
